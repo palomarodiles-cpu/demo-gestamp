@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Narratio · Demo UI</title>
+  <meta name="description" content="Demo UI independiente de Narratio (SaaS + API para storytelling verificado).">
+  <link rel="stylesheet" href="assets/styles.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo-mark" aria-hidden="true"></div>
+        <span class="brand-name">Narratio</span>
+      </div>
+      <nav class="menu" aria-label="Primary">
+        <a href="#problema">Problema</a>
+        <a href="#solucion">Solución</a>
+        <a href="#producto">Producto</a>
+        <a href="#casos">Casos</a>
+        <a href="#cta" class="btn btn--primary">Solicitar demo</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Abrir menú" onclick="toggleMenu()">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Storytelling verificado, listo para integrar</h1>
+        <p class="lead">
+          SaaS + API que transforma notas, artículos y posts en narrativas auditables con evidencias, trazabilidad y un Trust Score en tiempo real.
+        </p>
+        <div class="actions">
+          <a href="#producto" class="btn btn--primary">Ver producto</a>
+          <a href="#api" class="btn btn--ghost">Explorar API</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="problema" class="section">
+      <div class="container grid two">
+        <div>
+          <h2>El problema</h2>
+          <p>En un entorno saturado, la falta de trazabilidad erosiona la confianza y aumenta el riesgo reputacional.</p>
+          <ul class="checklist">
+            <li>Fuentes dispersas y sin verificación explícita</li>
+            <li>Procesos manuales lentos y poco escalables</li>
+            <li>Regulación creciente (DSA, compliance)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Por qué ahora</h3>
+          <p>Las organizaciones necesitan publicar con evidencia y un rastro auditable de cómo se construyó cada pieza de contenido.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="solucion" class="section alt">
+      <div class="container">
+        <h2>La solución</h2>
+        <p class="muted">Pipeline de verificación en cinco etapas con salida explicable y trazable.</p>
+        <div class="grid five">
+          <div class="stage"><span>1</span><strong>Análisis semántico</strong><em>20%</em></div>
+          <div class="stage"><span>2</span><strong>Clasificación de veracidad</strong><em>25%</em></div>
+          <div class="stage"><span>3</span><strong>Trazabilidad de fuentes</strong><em>30%</em></div>
+          <div class="stage"><span>4</span><strong>Evaluación de confianza</strong><em>15%</em></div>
+          <div class="stage"><span>5</span><strong>Informe estructurado</strong><em>10%</em></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="producto" class="section">
+      <div class="container grid two">
+        <div class="card">
+          <h3>Editor de contenido verificado</h3>
+          <p>Escribe, verifica y publica con trazabilidad integrada. Tags, evidencias y Trust Score visibles.</p>
+          <button class="btn btn--secondary" onclick="alert('Demo local del editor');">Abrir demo</button>
+        </div>
+        <div class="card">
+          <h3>Dashboard de trazabilidad</h3>
+          <p>Explora el grafo de evidencias, auditorías y métricas de confianza.</p>
+          <button class="btn btn--secondary" onclick="alert('Demo local del dashboard');">Abrir demo</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="api" class="section alt">
+      <div class="container">
+        <h2>Integración vía API</h2>
+        <pre class="code"><code>POST /verify
+Authorization: Bearer &lt;token&gt;
+Content-Type: application/json
+
+{
+  "input": "Texto o URL a verificar",
+  "options": {"language": "es"}
+}</code></pre>
+      </div>
+    </section>
+
+    <section id="casos" class="section">
+      <div class="container grid three">
+        <div class="card">
+          <h4>Medios</h4>
+          <p>Publica con evidencia y trazabilidad para reforzar confianza.</p>
+        </div>
+        <div class="card">
+          <h4>Corporativo</h4>
+          <p>Comunicación con compliance y rastro auditable.</p>
+        </div>
+        <div class="card">
+          <h4>Legal</h4>
+          <p>Informes con referencias cruzadas y custodia de evidencia.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="cta" class="cta">
+      <div class="container">
+        <h2>¿Preparamos un piloto?</h2>
+        <p>Integra verificación y trazabilidad sin cambiar tu stack.</p>
+        <a href="mailto:hello@narratio.app" class="btn btn--primary">Solicitar demo</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container small muted">
+      © <span id="year"></span> Narratio · Editorial-tech for verified storytelling
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
